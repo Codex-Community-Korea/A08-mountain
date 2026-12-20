@@ -1,4 +1,12 @@
-# DungeonDeep
+# 마운틴
+
+**Campus War: AI Game Build** · 2026년 12월 20일 · 서울대학교 39동
+
+| 조 | 팀 번호 | 팀명 |
+|---|---|---|
+| A조 | A08 | 마운틴 |
+
+## DungeonDeep
 
 Campus War: AI Game Build 참가용 Unity 프로젝트입니다. 게임 기획은 [GameDesign.md](GameDesign.md)를 참고하세요.
 
