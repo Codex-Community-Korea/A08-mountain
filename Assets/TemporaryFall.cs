@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 [DefaultExecutionOrder(100)]
 public sealed class TemporaryFall : MonoBehaviour
 {
+    public FallRush fallRush=new();
     public RopeArena arena;
     public PolygonCollider2D pit;
     public SpriteRenderer[] ledges;
@@ -21,6 +22,7 @@ public sealed class TemporaryFall : MonoBehaviour
     bool below, clubVisible;
     SpriteRenderer standing;
     public bool InShaft => below;
+    public bool CanEnter => standing && arena.Run.LastFloor+1>arena.Run.Floor && !arena.Run.Finished;
     public SpriteRenderer StandingOn => standing;
     public float FallSpeed => speed;
     readonly System.Collections.Generic.List<float> levels=new();
@@ -46,13 +48,22 @@ public sealed class TemporaryFall : MonoBehaviour
             limits[i]=Vector2.Dot(n,a);
         }
     }
+    public void DrawRush()
+    {
+        if(!below || standing || arena.Run.Finished) return;
+        float z=Body.transform.position.z;
+        int first=arena.Run.LastFloor;
+        int next=first;
+        while(next<levels.Count && levels[next]<=z) next++;
+        fallRush.Draw(speed,next-first,next>first?z-levels[next-1]:0);
+    }
     public void ResetTracking() => previous=Body.position;
     void LateUpdate()
     {
         if(Time.timeScale==0) return;
-        var k=Keyboard.current;
         if(!below)
         {
+            if(arena.Run.Finished || arena.Run.Floor==Expedition.FinalFloor) return;
             if(!arena.enabled || !pit.isActiveAndEnabled) { ResetTracking(); return; }
             Vector2 current=Body.position;
             Bounds bounds=Opening;
@@ -67,15 +78,20 @@ public sealed class TemporaryFall : MonoBehaviour
             if(!Crossing(start,current,out Vector2 contact)) return;
             Enter(contact);
         }
-        if(k!=null && k.rKey.wasPressedThisFrame)
+        if(arena.Run.Finished && DungeonInput.ConfirmEnd)
         {
             ReturnToArena();
-            if(arena.Run.Dead) arena.RestartRun();
+            arena.RestartRun();
             return;
         }
         if(arena.Run.Dead) return;
-        Vector2 input=k==null ? Vector2.zero : new Vector2(
-            k.dKey.ReadValue()-k.aKey.ReadValue(),k.wKey.ReadValue()-k.sKey.ReadValue());
+        if(CanEnter && DungeonInput.Use && arena.Run.EnterFloor(arena.Remaining))
+        {
+            ReturnToArena();
+            arena.PrepareFloor();
+            return;
+        }
+        Vector2 input=DungeonInput.Move;
         Advance(input,Time.deltaTime);
     }
     bool Crossing(Vector2 from,Vector2 to,out Vector2 contact)
@@ -117,6 +133,14 @@ public sealed class TemporaryFall : MonoBehaviour
         Body.simulated=false;
         Body.transform.position=point;
         standing=null;
+        if(arena.Run.Floor>1)
+            foreach(var ledge in ledges)
+                if(ledge && FloorAt(ledge.transform.position.z)==arena.Run.Floor-1)
+                {
+                    standing=ledge;
+                    Body.transform.position=ledge.bounds.center;
+                    break;
+                }
         speed=elapsed=0;
         below=true;
     }
@@ -168,6 +192,7 @@ public sealed class TemporaryFall : MonoBehaviour
                 {
                     speed=0;
                     arena.Run.Land(FloorAt(z));
+                    arena.sounds.Land(arena.Run.Drop);
                     if(arena.Run.Dead) dt=0;
                 }
             }

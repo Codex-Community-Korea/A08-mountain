@@ -14,6 +14,9 @@ public sealed class FlyWings : MonoBehaviour
     void Awake()
     {
         body=GetComponent<SpriteRenderer>();
+        PixelStyle.Apply(torso,32);
+        PixelStyle.Apply(leftWing,32);
+        PixelStyle.Apply(rightWing,32);
         tint=new MaterialPropertyBlock();
         phase=Mathf.Repeat(transform.GetSiblingIndex()*.618034f,1);
         Pose(phase);

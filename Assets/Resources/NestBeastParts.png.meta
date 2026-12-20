@@ -1,0 +1,573 @@
+fileFormatVersion: 2
+guid: 7ff8bf513983403fb3e1e6676899eca2
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Thorax
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 447
+        width: 74
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5878378378378378, y: 0.6076923076923078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ba86e1f51ab01ecce8b561b7fefa48
+      internalID: 320001010
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stump
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 473
+        width: 51
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5196078431372549, y: 0.5512820512820513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbbbb01f9c0f719e7d4b0559d6af184
+      internalID: 320001020
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera0_0
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 475
+        width: 19
+        height: 37
+      alignment: 9
+      pivot: {x: 0.39473684210526316, y: 0.14864864864864868}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d04f6e7ee6407530d01562c8336ceac
+      internalID: 320001030
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera0_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 485
+        width: 13
+        height: 27
+      alignment: 9
+      pivot: {x: 0.34615384615384615, y: 0.16666666666666663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0259e2812e40febfed3b37f3cec6e0
+      internalID: 320001040
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 26
+        height: 29
+      alignment: 9
+      pivot: {x: 0.21153846153846154, y: 0.18965517241379315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10745ea97f09f44ffee2ccc003147c4
+      internalID: 320001050
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera1_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 392
+        width: 13
+        height: 20
+      alignment: 9
+      pivot: {x: 0.34615384615384615, y: 0.22499999999999998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b7c87d2c115320da91244da075d676
+      internalID: 320001060
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera2_0
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 383
+        width: 31
+        height: 29
+      alignment: 9
+      pivot: {x: 0.1774193548387097, y: 0.18965517241379315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5049f8ae5a6beda9a2a025239058a631
+      internalID: 320001070
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera2_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 395
+        width: 33
+        height: 17
+      alignment: 9
+      pivot: {x: 0.13636363636363635, y: 0.6764705882352942}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90a9bfb6fa8f22890c5ffc8ed63f8dd
+      internalID: 320001080
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera3_0
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 388
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.171875, y: 0.7708333333333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f5a03515a927cbb4bc3d169184d406
+      internalID: 320001090
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viscera3_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 297
+        width: 30
+        height: 15
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa41d155b7d84c5aefb9f8cf56d9de8
+      internalID: 320001100
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShoulderL
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 292
+        width: 68
+        height: 20
+      alignment: 9
+      pivot: {x: 0.875, y: 0.42500000000000004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c34d800f135a8fc079946a9fccedb2
+      internalID: 320001110
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElbowL
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 254
+        width: 25
+        height: 58
+      alignment: 9
+      pivot: {x: 0.3, y: 0.8706896551724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d7c02f78853546daa734153399c305
+      internalID: 320001120
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WristL
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 280
+        width: 35
+        height: 32
+      alignment: 9
+      pivot: {x: 0.7857142857142857, y: 0.671875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabb7d805a095ce4acdc3f85a2457e6c
+      internalID: 320001130
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShoulderR
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 286
+        width: 47
+        height: 26
+      alignment: 9
+      pivot: {x: 0.18085106382978725, y: 0.6730769230769231}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb8d40f6bf5b32dcbc0039e6eff54f9
+      internalID: 320001140
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElbowR
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 171
+        width: 67
+        height: 41
+      alignment: 9
+      pivot: {x: 0.8880597014925373, y: 0.8170731707317074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9bc850b3bc417b9a20708596e452ab
+      internalID: 320001150
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WristR
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 178
+        width: 35
+        height: 34
+      alignment: 9
+      pivot: {x: 0.7857142857142857, y: 0.7794117647058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67caaca20ccfbe16b2a44fe7f4476ae
+      internalID: 320001160
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neck
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 168
+        width: 43
+        height: 44
+      alignment: 9
+      pivot: {x: 0.45348837209302323, y: 0.5340909090909092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d92f232a87f2399ad886933d012794
+      internalID: 320001170
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpperJaw
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 129
+        width: 75
+        height: 83
+      alignment: 9
+      pivot: {x: 0.8733333333333333, y: 0.7530120481927711}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c363068e61725591918896a77a82a9a
+      internalID: 320001180
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LowerJaw
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 126
+        width: 42
+        height: 86
+      alignment: 9
+      pivot: {x: 0.6309523809523809, y: 0.936046511627907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27efabef5bf1794b5046e7983025389e
+      internalID: 320001190
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tongue
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 40
+        height: 72
+      alignment: 9
+      pivot: {x: 0.8625, y: 0.9236111111111112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577809342d14bb6995b3e6321e0882f1
+      internalID: 320001200
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpineDisc
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 83
+        width: 29
+        height: 29
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79027522c6adc5c02170cd646988dbe5
+      internalID: 320001210
+      vertices: []
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Thorax: 320001010
+      Stump: 320001020
+      Viscera0_0: 320001030
+      Viscera0_1: 320001040
+      Viscera1_0: 320001050
+      Viscera1_1: 320001060
+      Viscera2_0: 320001070
+      Viscera2_1: 320001080
+      Viscera3_0: 320001090
+      Viscera3_1: 320001100
+      ShoulderL: 320001110
+      ElbowL: 320001120
+      WristL: 320001130
+      ShoulderR: 320001140
+      ElbowR: 320001150
+      WristR: 320001160
+      Neck: 320001170
+      UpperJaw: 320001180
+      LowerJaw: 320001190
+      Tongue: 320001200
+      SpineDisc: 320001210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
