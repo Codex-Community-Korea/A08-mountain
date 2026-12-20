@@ -1,0 +1,40 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DungeonDeep · 10층 경로 기획</title>
+<style>
+*{box-sizing:border-box}body{background:#11161e;color:#edf1f5;font:15px/1.6 "Malgun Gothic",sans-serif;margin:3vw auto;padding:0 3%;max-width:1260px}h1{margin:0;font-size:29px}p,small{color:#acbbca}main{display:grid;grid-template-columns:1.4fr 1fr;gap:22px}section{background:#19212d;border-radius:16px;padding:18px}table{width:100%;border-collapse:collapse;text-align:center}td,th{padding:11px 4px;border-bottom:1px solid #303c4c}th{color:#a4b5c6;font-size:13px}td:nth-child(2){text-align:left}td:nth-child(4),b{color:#83e1c0}td:nth-child(3),td:nth-child(5),i{color:#ffc077;font-style:normal}small{display:block}svg{width:100%;max-height:740px}text{font:bold 15px sans-serif;fill:white;text-anchor:middle}h3{margin:0 0 10px} @media(max-width:850px){main{grid-template-columns:1fr}body{font-size:13px}section{padding:10px}}
+</style>
+<h1>DungeonDeep · 지하 10층 경로안</h1>
+<p>한 판에 5~8개 층을 방문한다. 중앙은 기본 경로, 좌우는 우회로나 지름길이다. 5층과 10층에서 모든 길이 다시 만난다.</p>
+<main><section><h3>층별 전투와 구멍 배치</h3>
+<table><thead><tr><th>층</th><th>공간과 핵심 행동</th><th>좌</th><th>중앙</th><th>우</th></tr></thead><tbody></tbody></table>
+<p>구멍은 방 너비의 20% · 50% · 80% 지점에 둔다. 진입 위치는 아래쪽 가장자리로 고정해 연속 추락을 막는다.</p>
+<p>중앙 구멍은 전투 중에도 열려 있다. 우회로에는 회복이나 강화 기회를 두고, 지름길에서는 보상을 건너뛴다. 보스 방의 중앙 출구만 처치 후 열린다.</p>
+<small>목적지 숫자는 기획용이다. 실제 맵에서는 구멍 주변의 광석, 이끼, 불빛으로 다음 방을 암시한다. 이번 안은 경로 확인을 위해 연결을 고정했다.</small>
+</section><section><h3>층 연결도　<b>━ 중앙</b>　<i>┄ 좌우</i></h3>
+<svg viewBox="0 0 420 730" role="img" aria-label="위에서 아래로 내려가는 던전 경로"></svg>
+<small>가장 짧은 길　1 → 3 → 5 → 7 → 10<br>긴 탐색 예시　1 → 2 → 4 → 5 → 6 → 8 → 9 → 10</small></section></main>
+<script>
+const floors=[
+['입구','기둥 하나로 로프 돌진 익히기',2,3,4,210,34],
+['이끼 샘','느린 적을 밀어내고 체력 회복',0,4,0,68,143],
+['수직 갱도','좁은 발판에서 돌진으로 통과',0,5,0,345,197],
+['광석 회랑','벽 반사로 광석을 깨고 봉 강화',0,5,0,68,252],
+['문지기','돌진을 기둥으로 유도하는 중간 보스',6,7,0,210,342],
+['버섯 정원','포자 구역을 로프로 횡단해 회복',0,8,0,68,425],
+['용광로','불길 사이에서 적을 튕겨 빠르게 탈출',9,10,0,345,457],
+['수정 가공소','연속 벽 반사에 성공하면 공격 강화',0,9,0,68,514],
+['붕괴 다리','무너지는 바닥을 피해 마지막 이동',0,10,0,125,600],
+['심연의 심장','돌진과 반사 공격으로 최종 보스 격파',0,'귀환',0,210,694]];
+const svg=document.querySelector('svg');let lines='',nodes='';
+floors.forEach(([name,desc,l,c,r,x,y],j)=>{
+document.querySelector('tbody').insertAdjacentHTML('beforeend','<tr><td>'+(j+1)+'</td><td>'+name+'<small>'+desc+'</small></td>'+[l,c,r].map(n=>'<td>'+(n||'·')+'</td>').join('')+'</tr>');
+[l,c,r].forEach((n,k)=>{
+if(!Number.isInteger(n)||!n)return;
+const [,,,,,u,v]=floors[n-1];
+let d='M'+x+' '+y+' L'+u+' '+v;
+if(j===0&&n===4)d='M210 34 Q268 156 68 252';
+lines+='<path d="'+d+'" stroke="'+(k===1?'#83e1c0':'#ffc077')+'" stroke-width="3" fill="none" '+(k===1?'':'stroke-dasharray="7 5"')+'/>';
+});
+nodes+='<g transform="translate('+x+' '+y+')"><rect x="-61" y="-27" width="122" height="54" rx="14" fill="'+([4,9].includes(j)?'#643644':'#26384b')+'" stroke="#8298ae"/><text y="-4">'+(j+1)+'층</text><text y="16" style="font-size:13px">'+name+'</text></g>';
+});svg.innerHTML=lines+nodes;
+</script></html>
