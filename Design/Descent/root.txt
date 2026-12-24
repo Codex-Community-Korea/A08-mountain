@@ -1,0 +1,17 @@
+--- !u!114 &10002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b75eb857169a4598b9bb56afa8d88a99, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DescentRun
+  head: {fileID: 4300000, guid: 8c4b626d892d58f4f80e725515b20e46, type: 2}
+  body: {fileID: 4300000, guid: f9f5ef593b621124a863e492fed40ebf, type: 2}
+  skin: {fileID: 2100000, guid: e5fc2c5e212daa94bbb4e70b2b570920, type: 2}
+  disc: {fileID: 21300000, guid: f44299c659bdb7c4297fcaae616a54eb, type: 3}
+  rect: {fileID: 21300000, guid: 13bae29fbea30d3499501aa97ec4673d, type: 3}

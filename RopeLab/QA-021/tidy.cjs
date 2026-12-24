@@ -1,0 +1,8 @@
+const fs=require('fs')
+let s=fs.readFileSync('index.html','utf8')
+s=s.replace('PROTOTYPE　/　15','PROTOTYPE　/　15').replace('J로 돌진\',dash:',"J를 떼면 돌진',dash:").replace(/  if\(phase==='tug'\)a=mix.counter[^\n]*\n/,'')
+s=s.replace('J 선제 돌진 · 1~4 프리셋','J 선제 돌진 · 로프 연결 시 계속 눌러 조준').replace('로프 연결 · 적에게서 멀어져 장력 만들기','버튼 유지 · 적에게서 멀어져 장력 만들기')
+s=s.replace('J 회피 →','J 회피 →').replace("if(!base&&values)setBase()","if(!base&&(values||!conflict))setBase()")
+s=s.replace("if(values)$('saved').textContent=(last?'마지막':a?'A':'B')+' 수치 복원 · 공격 조합 유지'","if(last||base||values)$('saved').textContent=(last?'마지막':base?'기본':a?'A':'B')+' 수치 복원 · 공격 조합 유지'")
+s=s.replace("if(!base&&(values||!conflict))setBase()","if(!base&&(values||!conflict))setBase()")
+fs.writeFileSync('index.html',s)

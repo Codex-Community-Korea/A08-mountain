@@ -1,0 +1,12 @@
+{
+  "BeforeEntry": {
+    "outer": 48.91,
+    "inner": 43.52,
+    "gap": 5.39
+  },
+  "NearEntry": {
+    "outer": 43.58,
+    "inner": 31.6,
+    "gap": 11.98
+  }
+}

@@ -9,6 +9,8 @@ public class RopeArena : MonoBehaviour
     [Header("Scene")]
     public Rigidbody2D player;
     public Transform moleArt, moleHead;
+    [Tooltip("비워 두면 기존 MoleLoop를 사용합니다. 플레이 중에도 교체할 수 있습니다.")]
+    public Texture2D loopOverride;
     [Range(0,4)] public int walkHeadPixels=2;
     [Range(0,6)] public float pullHeadPixels=4, dashHeadPixels=3;
     [Min(.01f)] public float strideLength=.65f;
@@ -704,8 +706,7 @@ public class RopeArena : MonoBehaviour
     {
         var source=rope.GetComponent<SpriteRenderer>();
         var tile=Resources.Load<Texture2D>("MoleCord");
-        var ring=Resources.Load<Texture2D>("MoleLoop");
-        tile.filterMode=ring.filterMode=FilterMode.Point;
+        tile.filterMode=FilterMode.Point;
         tile.wrapMode=TextureWrapMode.Repeat;
         cord=rope.gameObject.AddComponent<LineRenderer>();
         cordMaterial=new Material(source.sharedMaterial);
@@ -721,9 +722,17 @@ public class RopeArena : MonoBehaviour
         loop.sharedMaterial=source.sharedMaterial;
         loop.sortingLayerID=source.sortingLayerID;
         loop.sortingOrder=7;
+        SetLoopTexture();
+        loop.enabled=false;
+    }
+    internal void SetLoopTexture()
+    {
+        if(!loop) return;
+        var ring=loopOverride ? loopOverride : Resources.Load<Texture2D>("MoleLoop");
+        ring.filterMode=FilterMode.Point;
+        if(loopSprite) Destroy(loopSprite);
         loopSprite=Sprite.Create(ring,new Rect(0,0,ring.width,ring.height),new Vector2(.5f,.5f),ring.width);
         loop.sprite=loopSprite;
-        loop.enabled=false;
     }
     void OnDestroy()
     {
@@ -827,7 +836,11 @@ public class RopeArenaInspector : UnityEditor.Editor
         if(impact) DrawGroup("bounceBoost","maxBounceSpeed","minImpactSpeed","impactSound","impactVolume","impactSprite","starColor","effectLifetime","starSize");
         scene=UnityEditor.EditorGUILayout.Foldout(scene,"씬 오브젝트 연결",true);
         if(scene) DrawGroup("player","moleArt","moleHead","club","rope","monsters","pillars","view");
+        var previousLoop=arena.loopOverride;
+        Field("loopOverride","고리 원화 (기본은 비움)");
         serializedObject.ApplyModifiedProperties();
+        if(Application.isPlaying && previousLoop!=arena.loopOverride)
+            arena.SetLoopTexture();
     }
     void OnSceneGUI()
     {

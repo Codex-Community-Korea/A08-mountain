@@ -1,0 +1,19 @@
+passive 1 82
+passive 2 82
+passive 3 82
+hold {
+  auto: false,
+  aim: 0,
+  landed: 101,
+  hurt: 0,
+  walls: 0,
+  streak: 101,
+  record: 101,
+  redirect: true
+}
+catch 1 tug 1
+catch 2 tug 1
+catch 3 tug 1
+long 1 0 0 0 free
+long 2 955 0 0 drill
+long 3 1000 0 0 hold

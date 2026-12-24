@@ -1,0 +1,257 @@
+{
+  "angles": [
+    {
+      "angle": 0,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 25.375000000000014,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 250,
+      "screenVelocity": 62.5
+    },
+    {
+      "angle": 0,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 33.375000000000014,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 250,
+      "screenVelocity": 62.5
+    },
+    {
+      "angle": 0,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 37.375000000000014,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 250,
+      "screenVelocity": 62.5
+    },
+    {
+      "angle": 30,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 25.67525309199225,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 216.50635094610968,
+      "screenVelocity": 54.12658773652742
+    },
+    {
+      "angle": 30,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 33.67023078643373,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 216.50635094610968,
+      "screenVelocity": 54.12658773652742
+    },
+    {
+      "angle": 30,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 37.66851936496358,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 216.50635094610968,
+      "screenVelocity": 54.12658773652742
+    },
+    {
+      "angle": 45,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 26.02691792750768,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 176.7766952966369,
+      "screenVelocity": 44.19417382415922
+    },
+    {
+      "angle": 45,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 34.01710693311532,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 176.7766952966369,
+      "screenVelocity": 44.19417382415922
+    },
+    {
+      "angle": 45,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 38.013749061963004,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 176.7766952966369,
+      "screenVelocity": 44.19417382415922
+    },
+    {
+      "angle": 60,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 26.47820775866658,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 125.00000000000003,
+      "screenVelocity": 31.250000000000007
+    },
+    {
+      "angle": 60,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 34.46392538260518,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 125.00000000000003,
+      "screenVelocity": 31.250000000000007
+    },
+    {
+      "angle": 60,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 38.45901046713386,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 125.00000000000003,
+      "screenVelocity": 31.250000000000007
+    },
+    {
+      "angle": 90,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 27.537253806838162,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 1.5308084989341916e-14,
+      "screenVelocity": 3.827021247335479e-15
+    },
+    {
+      "angle": 90,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 35.519483112167556,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 1.5308084989341916e-14,
+      "screenVelocity": 3.827021247335479e-15
+    },
+    {
+      "angle": 90,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 39.51329329760078,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": 1.5308084989341916e-14,
+      "screenVelocity": 3.827021247335479e-15
+    },
+    {
+      "angle": 135,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 28.968952995219297,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": -176.77669529663686,
+      "screenVelocity": -44.194173824159215
+    },
+    {
+      "angle": 135,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 36.96084140021855,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": -176.77669529663686,
+      "screenVelocity": -44.194173824159215
+    },
+    {
+      "angle": 135,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 40.95797329823038,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": -176.77669529663686,
+      "screenVelocity": -44.194173824159215
+    },
+    {
+      "angle": 180,
+      "gap": 24,
+      "phase": "tug",
+      "distance": 29.54166666666667,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": -250,
+      "screenVelocity": -62.5
+    },
+    {
+      "angle": 180,
+      "gap": 32,
+      "phase": "tug",
+      "distance": 37.54166666666667,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": -250,
+      "screenVelocity": -62.5
+    },
+    {
+      "angle": 180,
+      "gap": 36,
+      "phase": "tug",
+      "distance": 41.54166666666667,
+      "tension": 0,
+      "speed": 0.25,
+      "playerV": 0,
+      "enemyV": -250,
+      "screenVelocity": -62.5
+    }
+  ],
+  "d0": 33.375000000000014,
+  "d1": 30.379060861000468,
+  "t1": 0,
+  "release": {
+    "phase": "drill",
+    "speed": 1
+  },
+  "inside": {
+    "distance": 4.016026920007182,
+    "phase": "tug",
+    "playerSpeed": 0
+  },
+  "clear": {
+    "shots": 11,
+    "hp": 100,
+    "bonus": 18,
+    "screen": "reward",
+    "after": 100,
+    "afterScreen": "exit"
+  },
+  "minimum": 111.16407494161128,
+  "spawns": []
+}

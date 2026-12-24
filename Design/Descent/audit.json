@@ -1,0 +1,20 @@
+{
+  "refs": 103,
+  "art": 104,
+  "Arena": 7,
+  "Gate": 16,
+  "StackWall": 180,
+  "Strata": 1157,
+  "Bedrock": 10,
+  "Drop_": 13,
+  "Landing": 14,
+  "Shop": 3,
+  "CaveSurface": 10,
+  "Enemy": 33,
+  "Guardian": 1,
+  "Cache": 6,
+  "abilityCost": 202,
+  "allCost": 554,
+  "firstShopMax": 40,
+  "fullRunMax": 283
+}
